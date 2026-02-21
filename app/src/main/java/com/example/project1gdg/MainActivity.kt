@@ -87,7 +87,7 @@ fun AryaProfileCard() {
 
         if (showFront) {
 
-            // ================= FRONT SIDE =================
+
             Column(
                 horizontalAlignment = Alignment.CenterHorizontally,
                 modifier = Modifier.padding(24.dp)
